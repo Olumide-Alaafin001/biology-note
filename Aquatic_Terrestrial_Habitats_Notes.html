@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aquatic & Terrestrial Habitats — SS1 Biology Notes</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900&family=Lora:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#0d3b22;--green:#1a5c38;--green2:#2d7a4f;--lime:#a8d5a2;
+  --gold:#c9972c;--gold2:#f0c060;--sky:#1a6080;--skylt:#eef4fb;
+  --coral:#b84030;--corallt:#fdf0ee;--teal:#1a7a6e;--teallt:#eaf4f2;
+  --purple:#5a3a7a;--purplt:#f2eef8;
+  --ink:#0e1a14;--paper:#f5f3ee;--cream:#fdfaf4;--muted:#5a6b5e;--rule:#c8d8c4;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Lora',Georgia,serif;background:var(--paper);color:var(--ink);font-size:16px;line-height:1.8}
+.cover{background:var(--forest);color:white;padding:80px 64px 64px;position:relative;overflow:hidden;min-height:340px}
+.cover::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 15% 50%,rgba(26,96,128,.45) 0%,transparent 60%),radial-gradient(ellipse at 85% 20%,rgba(26,122,110,.25) 0%,transparent 55%)}
+.cover::after{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 1px,transparent 1px 72px),repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 72px)}
+.cover-inner{position:relative;z-index:1}
+.cover-eye{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:4px;color:var(--lime);text-transform:uppercase;margin-bottom:18px}
+.cover h1{font-family:'Playfair Display',serif;font-size:clamp(40px,6vw,72px);font-weight:900;line-height:1.02;margin-bottom:10px}
+.cover h1 em{color:var(--gold2);font-style:normal}
+.cover-sub{font-size:17px;color:rgba(255,255,255,.72);font-style:italic;margin-bottom:36px;max-width:560px}
+.cover-badges{display:flex;gap:10px;flex-wrap:wrap}
+.badge{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:1px;padding:5px 14px;border-radius:20px;background:rgba(255,255,255,.1);color:var(--lime);border:1px solid rgba(168,213,162,.3)}
+.toc{background:var(--green);padding:24px 64px}
+.toc h2{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:3px;color:var(--lime);text-transform:uppercase;margin-bottom:14px}
+.toc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:4px}
+.toc a{color:rgba(255,255,255,.8);text-decoration:none;font-family:'Outfit',sans-serif;font-size:13px;padding:6px 10px;border-radius:4px;transition:background .2s;display:block}
+.toc a:hover{background:rgba(255,255,255,.12)}
+.toc a span{color:var(--lime);font-family:'JetBrains Mono',monospace;font-size:10px;margin-right:8px}
+.page{max-width:920px;margin:0 auto;padding:0 48px 100px}
+.sec-hdr{display:flex;align-items:baseline;gap:18px;margin:64px 0 20px;padding-bottom:14px;border-bottom:3px solid var(--green)}
+.sec-num{font-family:'Playfair Display',serif;font-size:52px;font-weight:900;color:var(--green);opacity:.17;line-height:1;flex-shrink:0}
+.sec-title{font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:var(--green)}
+.sec-sub{font-family:'Lora',serif;font-size:14px;color:var(--muted);font-style:italic;margin-top:-16px;margin-bottom:20px}
+.obj{background:var(--green);color:white;border-radius:6px;padding:20px 28px;margin-bottom:28px;font-size:14px}
+.obj-lbl{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:3px;color:var(--lime);text-transform:uppercase;margin-bottom:10px;display:block}
+.obj ul{padding-left:20px}.obj li{margin-bottom:5px;color:rgba(255,255,255,.9);line-height:1.65}
+p{margin-bottom:18px}
+.hl{background:var(--gold2);color:var(--ink);font-weight:600;padding:1px 5px;border-radius:2px}
+.note{border-left:5px solid var(--green2);background:#eef6ee;padding:18px 22px;border-radius:0 6px 6px 0;margin:22px 0;font-size:15px}
+.note.gold{background:#fdf6e3;border-left-color:var(--gold)}.note.gold strong{color:var(--gold)}
+.note.coral{background:var(--corallt);border-left-color:var(--coral)}.note.coral strong{color:var(--coral)}
+.note.sky{background:var(--skylt);border-left-color:var(--sky)}.note.sky strong{color:var(--sky)}
+.note.teal{background:var(--teallt);border-left-color:var(--teal)}.note.teal strong{color:var(--teal)}
+.note strong{color:var(--green)}.note ul{padding-left:20px;margin-top:8px}.note li{margin-bottom:5px;font-size:14.5px;line-height:1.65}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:22px 0}
+.col-box{border-radius:6px;padding:18px 20px}
+.col-box h4{font-family:'Playfair Display',serif;font-size:17px;margin-bottom:10px}
+.col-box ul{padding-left:20px;font-size:14px;line-height:2}
+.green-col{background:#eef6ee;border:1px solid #b8d8b8}.green-col h4{color:var(--green)}
+.sky-col{background:var(--skylt);border:1px solid #b0cce0}.sky-col h4{color:var(--sky)}
+.teal-col{background:var(--teallt);border:1px solid #80c0b8}.teal-col h4{color:var(--teal)}
+.coral-col{background:var(--corallt);border:1px solid #d8a8a0}.coral-col h4{color:var(--coral)}
+.tbl-wrap{overflow-x:auto;margin:20px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:480px}
+thead th{background:var(--forest);color:white;padding:11px 14px;text-align:left;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px}
+tbody tr:nth-child(even){background:#f0f5f0}
+tbody td{padding:10px 14px;border-bottom:1px solid var(--rule);vertical-align:top;line-height:1.65}
+tbody tr:last-child td{border-bottom:none}
+td strong{color:var(--green)}
+h3.sub{font-family:'Playfair Display',serif;font-size:21px;color:var(--green2);margin:26px 0 10px}
+/* Ocean zones */
+.ocean-zones{display:flex;gap:0;margin:22px 0;border-radius:8px;overflow:hidden;border:1px solid var(--rule)}
+.ocean-zone{flex:1;padding:16px 14px;border-right:1px solid var(--rule)}
+.ocean-zone:last-child{border-right:none}
+.oz-title{font-family:'Playfair Display',serif;font-size:14px;font-weight:700;margin-bottom:4px}
+.oz-depth{font-family:'JetBrains Mono',monospace;font-size:10px;margin-bottom:8px}
+.oz-body{font-size:12.5px;line-height:1.7}
+/* Nigeria zones stack */
+.zone-stack{display:flex;flex-direction:column;gap:6px;margin:22px 0}
+.zone-row{display:flex;align-items:stretch;border-radius:4px;overflow:hidden;border:1px solid var(--rule)}
+.zone-label{padding:12px 16px;min-width:190px;color:white;display:flex;flex-direction:column;justify-content:center;flex-shrink:0}
+.zone-label strong{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;display:block;margin-bottom:2px}
+.zone-label span{font-size:10px;opacity:.8}
+.zone-data{flex:1;padding:10px 18px;font-size:13.5px;line-height:1.65;background:var(--cream)}
+.zone-data b{color:var(--green)}
+/* Adaptation type blocks */
+.adapt-type{display:flex;border-radius:6px;overflow:hidden;margin:12px 0;border:1px solid var(--rule)}
+.adapt-label{writing-mode:vertical-rl;transform:rotate(180deg);padding:12px 8px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:2px;font-weight:700;color:white;text-align:center;flex-shrink:0;min-width:40px}
+.adapt-content{padding:14px 20px;flex:1}
+.adapt-content strong{display:block;font-size:15px;margin-bottom:6px}
+.adapt-content ul{padding-left:18px;font-size:14px;line-height:1.9}
+/* Comparison table */
+.comp-table{width:100%;border-collapse:collapse;margin:22px 0;font-size:14px}
+.comp-table thead th{padding:12px 16px;text-align:left;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:white}
+.comp-table tbody tr:nth-child(even){background:#f8faf8}
+.comp-table tbody td{padding:10px 16px;border-bottom:1px solid var(--rule);vertical-align:top;line-height:1.65}
+/* Life cycle */
+.life-cycle{display:flex;gap:0;margin:22px 0;align-items:stretch}
+.lc-step{flex:1;padding:14px 12px;border-radius:0;text-align:center;display:flex;flex-direction:column;gap:6px}
+.lc-num{font-family:'Playfair Display',serif;font-size:28px;font-weight:900;opacity:.3;line-height:1}
+.lc-title{font-weight:700;font-size:14px}
+.lc-body{font-size:12.5px;line-height:1.65}
+.lc-arrow{display:flex;align-items:center;font-size:22px;color:var(--muted);padding-top:10px;flex-shrink:0}
+/* Exam */
+.exam-box{background:#fdf6e3;border:2px solid var(--gold);border-radius:8px;padding:26px 32px;margin:28px 0}
+.exam-tag{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:3px;color:var(--gold);margin-bottom:10px;display:block}
+.exam-box h3{font-family:'Playfair Display',serif;font-size:22px;margin-bottom:18px}
+.q-block{margin-bottom:20px;padding-bottom:16px;border-bottom:1px dashed var(--rule)}
+.q-block:last-child{border-bottom:none;margin-bottom:0}
+.q-num{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--gold);margin-bottom:4px}
+.q-opts{padding-left:20px;margin-top:6px;font-size:14px;line-height:2.3}
+.q-ans{background:var(--green);color:var(--lime);font-family:'JetBrains Mono',monospace;font-size:11px;margin-top:8px;padding:5px 12px;border-radius:4px;display:inline-block}
+/* Checklist */
+.checklist{background:var(--forest);color:white;border-radius:8px;padding:28px 32px;margin:28px 0}
+.checklist h3{font-family:'Playfair Display',serif;font-size:22px;color:var(--gold2);margin-bottom:20px}
+.check-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 24px}
+.check-item{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:13.5px;line-height:1.55;color:rgba(255,255,255,.88)}
+.tick{color:var(--gold2);font-size:14px;flex-shrink:0;margin-top:3px}
+.back-top{position:fixed;bottom:28px;right:28px;background:var(--green);color:white;border:none;border-radius:50%;width:44px;height:44px;font-size:18px;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.25);display:none;z-index:999}
+.page-footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--rule);font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);text-align:center;letter-spacing:1px;line-height:2}
+@media print{.cover,.obj,.checklist{-webkit-print-color-adjust:exact;print-color-adjust:exact}.page{padding:0 24px 40px}.back-top,.toc{display:none!important}}
+@media(max-width:640px){.page{padding:0 20px 60px}.cover{padding:48px 22px 40px}.two-col,.check-grid{grid-template-columns:1fr}.ocean-zones,.life-cycle{flex-direction:column}.lc-arrow{display:none}.zone-label{min-width:130px}}
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="cover-inner">
+    <div class="cover-eye">Biology · SS1 / Year 10 · Teacher Notes</div>
+    <h1>Aquatic &amp;<br><em>Terrestrial Habitats</em></h1>
+    <p class="cover-sub">A complete guide to water and land habitats — organisms, adaptations, food chains, and conservation in Nigeria</p>
+    <div class="cover-badges">
+      <span class="badge">WAEC</span><span class="badge">NECO</span><span class="badge">JAMB</span>
+      <span class="badge">Cambridge</span><span class="badge">Ref: Essential Biology — M.C. Michael</span>
+    </div>
+  </div>
+</div>
+
+<div class="toc">
+  <h2>Contents</h2>
+  <div class="toc-grid">
+    <a href="#s1"><span>01</span>Introduction — What Are Habitats?</a>
+    <a href="#s2"><span>02</span>Aquatic Habitats</a>
+    <a href="#s3"><span>03</span>Organisms in Aquatic Habitats</a>
+    <a href="#s4"><span>04</span>Terrestrial Habitats</a>
+    <a href="#s5"><span>05</span>Organisms in Terrestrial Habitats</a>
+    <a href="#s6"><span>06</span>Comparing Aquatic &amp; Terrestrial</a>
+    <a href="#s7"><span>07</span>Food Chains in Both Habitats</a>
+    <a href="#s8"><span>08</span>Threats &amp; Conservation</a>
+    <a href="#s9"><span>09</span>Exam Practice Questions</a>
+    <a href="#s10"><span>10</span>Master Checklist</a>
+  </div>
+</div>
+
+<div class="page">
+
+<!-- S1 -->
+<div id="s1" class="sec-hdr"><span class="sec-num">01</span><span class="sec-title">Introduction — What Are Habitats?</span></div>
+<p class="sec-sub">Where organisms live and why — the two great categories of natural habitat</p>
+<div class="obj"><span class="obj-lbl">Learning Objectives</span><ul>
+  <li>Define habitat and explain the difference between aquatic and terrestrial habitats</li>
+  <li>State the main types of aquatic and terrestrial habitats with Nigerian examples</li>
+  <li>Explain the abiotic factors that determine habitat type</li>
+  <li>Explain what makes each habitat suitable for certain organisms but not others</li>
+</ul></div>
+<p>A <span class="hl">habitat</span> is the natural place where an organism lives, feeds, reproduces, and finds shelter. Every organism is perfectly suited to its habitat through <strong>adaptations</strong> developed over millions of years of natural selection. The two broadest categories of habitat on Earth are <strong style="color:var(--sky)">aquatic</strong> (water-based) and <strong style="color:var(--green)">terrestrial</strong> (land-based).</p>
+<p>Nigeria, lying entirely within the tropics between 4°N and 14°N, contains an extraordinary diversity of both aquatic and terrestrial habitats — from the Atlantic Ocean coastline and the Niger Delta mangroves in the south, to the shrinking Lake Chad and advancing Sahara in the north.</p>
+<div class="two-col">
+  <div class="col-box sky-col"><h4>💧 Aquatic Habitats</h4><ul>
+    <li>Water-based — organisms live IN or ON water</li>
+    <li>Freshwater: rivers, lakes, ponds, swamps</li>
+    <li>Marine: ocean, coral reef, coastal zones</li>
+    <li>Estuarine/Mangrove: where river meets sea</li>
+    <li><strong>Nigeria:</strong> River Niger, Lake Chad, Niger Delta, Atlantic coast from Lagos to Calabar</li>
+  </ul></div>
+  <div class="col-box green-col"><h4>🌿 Terrestrial Habitats</h4><ul>
+    <li>Land-based — organisms live ON or IN the ground</li>
+    <li>Rainforest: Cross River, Edo, Ondo States</li>
+    <li>Savanna: Guinea, Sudan, Sahel zones</li>
+    <li>Desert/Semi-arid: Borno, Yobe, Sokoto States</li>
+    <li>Montane: Jos Plateau (Plateau State, ~1,200 m)</li>
+  </ul></div>
+</div>
+
+<!-- S2 -->
+<div id="s2" class="sec-hdr"><span class="sec-num">02</span><span class="sec-title">Aquatic Habitats</span></div>
+<p class="sec-sub">Freshwater, marine, and estuarine environments — Nigeria's watery world</p>
+<div class="obj"><span class="obj-lbl">Learning Objectives</span><ul>
+  <li>Define aquatic habitat and describe its main characteristics</li>
+  <li>Distinguish between freshwater, marine, and estuarine habitats</li>
+  <li>Describe the physical factors (abiotic) that characterise aquatic habitats</li>
+  <li>Name organisms found in each type of aquatic habitat in Nigeria</li>
+</ul></div>
+<p><span class="hl">Aquatic habitats</span> are environments where water is the medium for life. Aquatic organisms must be adapted to survive in water — they need mechanisms for buoyancy, gas exchange in water, osmoregulation, and movement through a dense medium. Aquatic habitats cover about <strong>71% of the Earth's surface</strong>.</p>
+<h3 class="sub">A. Freshwater Habitats</h3>
+<p>Freshwater habitats contain water with very low salt concentration (less than 0.5 parts per thousand). They include rivers, streams, lakes, ponds, swamps, and wetlands. Freshwater habitats are either <strong>lotic</strong> (flowing — rivers and streams) or <strong>lentic</strong> (still — lakes and ponds).</p>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Type</th><th>Key Characteristics</th><th>Organisms Found</th><th>Nigerian Example</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Rivers &amp; Streams</strong></td><td>Moving (lotic) water; well-oxygenated due to turbulence; organisms must resist or avoid current; clear or turbid depending on load</td><td>Nile perch, tiger fish, Clarias catfish, tilapia, hippo, crocodile, kingfisher, otter, water snakes</td><td>River Niger (4,184 km — West Africa's longest), River Benue, Cross River, Kaduna River</td></tr>
+    <tr><td><strong>Lakes</strong></td><td>Still (lentic) water; temperature stratified; oxygen decreases with depth; seasonal algal blooms; larger water body</td><td>Tilapia, catfish, freshwater crabs, water lily, waterfowl (ducks, herons), frogs, turtles</td><td>Lake Chad (shrunken by 90% since 1960 — major ecological disaster); Kainji Lake (man-made dam)</td></tr>
+    <tr><td><strong>Ponds</strong></td><td>Small, shallow, still water; warm throughout; high organic matter; often seasonal; less diverse than lakes</td><td>Water beetles, dragonfly larvae, frogs, toads, Hydra, water snails, duckweed, green algae</td><td>Farm ponds across Nigeria; seasonal pools in Guinea Savanna after rainy season</td></tr>
+    <tr><td><strong>Swamps &amp; Wetlands</strong></td><td>Shallow, waterlogged soil; rich in nutrients; seasonal flooding; important carbon stores; critical bird habitats</td><td>Hippo, papyrus reed, sitatunga antelope, shoebill stork, lungfish, wading birds</td><td>Hadejia-Nguru Wetlands (Jigawa/Yobe) — Ramsar-listed international bird habitat; Lokoja floodplains</td></tr>
+  </tbody>
+</table></div>
+
+<h3 class="sub">B. Marine (Ocean) Habitats</h3>
+<p>Marine habitats are saltwater environments with an average salinity of 35 parts per thousand. The ocean is divided into zones based on depth and light penetration:</p>
+<div class="ocean-zones">
+  <div class="ocean-zone" style="background:#fdf6e3">
+    <div class="oz-title" style="color:var(--gold)">Intertidal Zone</div>
+    <div class="oz-depth" style="color:var(--gold)">Between high &amp; low tide marks</div>
+    <div class="oz-body">Exposed to air twice daily. Highly variable temperature. <br><strong>Organisms:</strong> Crabs, limpets, barnacles, mussels, sea anemones, periwinkles, seaweed.</div>
+  </div>
+  <div class="ocean-zone" style="background:var(--skylt)">
+    <div class="oz-title" style="color:var(--sky)">Neritic Zone ⭐</div>
+    <div class="oz-depth" style="color:var(--sky)">0–200 m · Photic (light reaches floor)</div>
+    <div class="oz-body">15–25°C (tropics). <strong>Most marine life. Most commercially important fish.</strong><br><strong>Organisms:</strong> Tuna, mackerel, herrings, snappers, seaweed, dolphins, sharks.</div>
+  </div>
+  <div class="ocean-zone" style="background:#eef6ee">
+    <div class="oz-title" style="color:var(--green)">Pelagic Zone</div>
+    <div class="oz-depth" style="color:var(--green)">Surface to deep · Photic &amp; Aphotic layers</div>
+    <div class="oz-body">Warm surface; cold below 200 m.<br><strong>Organisms:</strong> Phytoplankton, zooplankton, flying fish, whale shark, tuna, jellyfish, dolphins.</div>
+  </div>
+  <div class="ocean-zone" style="background:var(--purplt)">
+    <div class="oz-title" style="color:var(--purple)">Benthic Zone</div>
+    <div class="oz-depth" style="color:var(--purple)">Below 200 m · No sunlight · 2–4°C</div>
+    <div class="oz-body">Complete darkness; extreme pressure; near freezing.<br><strong>Organisms:</strong> Angler fish, giant squid, tube worms, sea cucumbers.</div>
+  </div>
+</div>
+
+<h3 class="sub">C. Estuarine and Mangrove Habitats</h3>
+<p>An <strong>estuary</strong> is where a river meets the sea. The water is <span class="hl">brackish</span> — a mixture of fresh and salt water that changes with the tides. Mangrove forests grow in the intertidal zone of tropical and subtropical estuaries.</p>
+<div class="note teal"><strong>The Niger Delta Mangrove — Nigeria's Most Unique Habitat:</strong><ul>
+  <li>The Niger Delta contains the <strong>LARGEST mangrove ecosystem in Africa</strong> and the <strong>3rd largest in the world</strong></li>
+  <li>Mangrove roots trap sediment — preventing coastal erosion and protecting inland areas from storm surges</li>
+  <li>Shallow, sheltered waters serve as <strong>NURSERY GROUNDS</strong> for hundreds of commercially important marine fish species</li>
+  <li>Mangroves filter water — removing pollutants and excess nutrients before they reach the open ocean</li>
+  <li>Home to species found nowhere else: Niger Delta red colobus monkey (critically endangered), African manatee</li>
+  <li><strong>Mudskipper</strong> (<em>Periophthalmus</em>) — a fish that can breathe air and walk on land using its fins — thrives here</li>
+  <li><strong>Oil pollution</strong> from pipeline spills is the greatest threat — some sites not cleaned for over 50 years (UNEP 2011 Report)</li>
+</ul></div>
+
+<h3 class="sub">Physical Factors (Abiotic) in Aquatic Habitats</h3>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Abiotic Factor</th><th>Freshwater</th><th>Marine</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Temperature</strong></td><td>More variable; shallow ponds warm rapidly in Nigerian sun; seasonal changes in rivers</td><td>Less variable; deep ocean near freezing; tropical surface 25–30°C year-round</td></tr>
+    <tr><td><strong>Light (Sunlight)</strong></td><td>Penetrates most ponds and shallow rivers; limited in deep or turbid lakes</td><td>Photic zone (0–200 m) receives light for photosynthesis; aphotic zone (below 200 m) has NO light</td></tr>
+    <tr><td><strong>Dissolved Oxygen</strong></td><td>Higher in fast, turbulent rivers; lower in warm, still ponds (especially during algal blooms)</td><td>Higher at surface due to wave mixing and photosynthesis; decreases with depth</td></tr>
+    <tr><td><strong>Salinity</strong></td><td>Very low (&lt;0.5 ppt); freshwater fish body fluids are MORE concentrated than water → water enters by osmosis → must produce large amounts of dilute urine</td><td>High (35 ppt); marine fish body fluids are LESS concentrated than seawater → water leaves → must drink seawater → produce small amounts of concentrated urine</td></tr>
+    <tr><td><strong>Current</strong></td><td>Fast rivers need streamlined bodies or anchoring adaptations; still ponds allow delicate structures</td><td>Ocean currents distribute nutrients, temperature, and organisms globally; affect migration patterns</td></tr>
+    <tr><td><strong>pH</strong></td><td>Typical 6.5–8.5; acid rain can severely lower pH in some Nigerian lakes and rivers</td><td>Typical 7.8–8.3 (slightly alkaline); ocean acidification from absorbed CO₂ is threatening coral reefs</td></tr>
+  </tbody>
+</table></div>
+
+<!-- S3 -->
+<div id="s3" class="sec-hdr"><span class="sec-num">03</span><span class="sec-title">Organisms in Aquatic Habitats</span></div>
+<p class="sec-sub">Producers, consumers, decomposers, and their remarkable adaptations</p>
+<div class="obj"><span class="obj-lbl">Learning Objectives</span><ul>
+  <li>Classify aquatic organisms: plankton, nekton, benthos, neuston</li>
+  <li>Describe the adaptations of named aquatic organisms with examples</li>
+  <li>Construct and interpret aquatic food chains</li>
+  <li>Explain osmoregulation in freshwater vs marine fish</li>
+</ul></div>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Group</th><th>Definition</th><th>Examples</th><th>Role</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Plankton</strong></td><td>Drift with water currents; cannot swim against them. Phytoplankton = plant-like (photosynthesise); Zooplankton = animal-like (consume)</td><td>Phytoplankton: diatoms, Chlorella, Anabaena; Zooplankton: Daphnia, Cyclops, copepods</td><td>Foundation of ALL aquatic food chains; phytoplankton produce ~50% of Earth's oxygen</td></tr>
+    <tr><td><strong>Nekton</strong></td><td>Organisms that actively swim against currents — powerful enough to control their direction</td><td>Fish (tilapia, Nile perch, catfish), dolphins, sea turtles, squid, adult shrimps</td><td>Primary, secondary, and tertiary consumers; most commercially important aquatic organisms</td></tr>
+    <tr><td><strong>Benthos</strong></td><td>Organisms that live on or in the bottom substrate — sediment, rocks, or mud</td><td>Crabs, crayfish, clams, oysters, starfish, sea urchins, benthic worms, barnacles</td><td>Important decomposers; filter feeders; food source for bottom-feeding fish</td></tr>
+    <tr><td><strong>Neuston</strong></td><td>Organisms that live on the surface film of water — above or below the surface tension</td><td>Water striders (Gerris), water measurers; floating plants: water hyacinth, duckweed</td><td>Exploit the surface tension interface; some are important food sources for fish</td></tr>
+  </tbody>
+</table></div>
+
+<h3 class="sub">Adaptations of Aquatic Organisms</h3>
+<div class="adapt-type">
+  <div class="adapt-label" style="background:var(--coral)">STRUCTURAL</div>
+  <div class="adapt-content">
+    <strong>Physical body features adapted for life in water</strong>
+    <ul>
+      <li><strong>Streamlined (fusiform) body:</strong> torpedo shape reduces water resistance — less energy needed for swimming</li>
+      <li><strong>Gills:</strong> large surface area and thin membranes extract dissolved oxygen directly from water — no air breathing needed</li>
+      <li><strong>Lateral line:</strong> sensory organ detecting water pressure changes and vibrations — detects predators and prey even in murky water</li>
+      <li><strong>Swim bladder:</strong> gas-filled sac provides buoyancy at any depth without continuous swimming effort</li>
+      <li><strong>Fins:</strong> for directional control, braking, and manoeuvring; tail fin provides thrust</li>
+      <li><strong>Scales + mucus coating:</strong> scales protect skin; mucus reduces friction as fish moves through water</li>
+      <li><strong>Mudskipper:</strong> pectoral fins modified as crutches for movement on land; breathes through moist skin and mouth lining</li>
+    </ul>
+  </div>
+</div>
+<div class="adapt-type">
+  <div class="adapt-label" style="background:var(--sky)">PHYSIOLOGICAL</div>
+  <div class="adapt-content">
+    <strong>Internal body processes suited to the aquatic environment</strong>
+    <ul>
+      <li><strong>Freshwater fish — osmoregulation:</strong> body fluids are MORE concentrated than surrounding freshwater → water continuously enters by osmosis → large kidneys produce LARGE AMOUNTS OF DILUTE URINE to expel excess water</li>
+      <li><strong>Marine fish — osmoregulation:</strong> body fluids are LESS concentrated than seawater → water continuously leaves by osmosis → fish DRINK SEAWATER and produce SMALL AMOUNTS OF CONCENTRATED URINE to conserve water</li>
+      <li><strong>Ectothermy (cold-bloodedness):</strong> body temperature matches the water — no energy wasted maintaining constant body temperature; metabolism adjusts with temperature</li>
+      <li><strong>Countercurrent exchange in gills:</strong> blood and water flow in opposite directions — maximises oxygen extraction efficiency (up to 80% of dissolved O₂ extracted)</li>
+    </ul>
+  </div>
+</div>
+<div class="adapt-type">
+  <div class="adapt-label" style="background:var(--green)">BEHAVIOURAL</div>
+  <div class="adapt-content">
+    <strong>Actions and patterns of behaviour that improve aquatic survival</strong>
+    <ul>
+      <li><strong>Schooling:</strong> swimming in large groups confuses predators — the "confusion effect" makes it hard to target an individual</li>
+      <li><strong>Tilapia mouth-brooding:</strong> parent holds eggs and fry in the mouth — protects from predators; a remarkable parental behaviour</li>
+      <li><strong>Mudskipper territoriality:</strong> stakes out and defends territories on exposed mud at low tide — ensures access to food-rich foraging areas</li>
+      <li><strong>Crocodile ambush:</strong> lies almost completely submerged with only eyes, ears, and nostrils above water — camouflaged predation strategy</li>
+    </ul>
+  </div>
+</div>
+
+<h3 class="sub">Aquatic Food Chains — Nigerian Examples</h3>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Habitat</th><th>Food Chain</th></tr></thead>
+  <tbody>
+    <tr><td><strong>River Niger (freshwater)</strong></td><td>Algae → Water fleas (Daphnia) → Juvenile tilapia → Adult Nile perch → Crocodile → Decomposers</td></tr>
+    <tr><td><strong>Freshwater pond</strong></td><td>Phytoplankton → Zooplankton → Small fish (mudfish) → Catfish → Fish eagle → Bacteria (decomposers)</td></tr>
+    <tr><td><strong>Atlantic Ocean (marine)</strong></td><td>Phytoplankton → Zooplankton → Sardines/herrings → Tuna → Shark → Decomposers</td></tr>
+    <tr><td><strong>Niger Delta mangrove</strong></td><td>Mangrove leaves (decomposing) → Shrimps and crabs → Mudskipper → Mangrove kingfisher → Crocodile</td></tr>
+  </tbody>
+</table></div>
+
+<!-- S4 -->
+<div id="s4" class="sec-hdr"><span class="sec-num">04</span><span class="sec-title">Terrestrial Habitats</span></div>
+<p class="sec-sub">Land-based environments — rainforest, savanna, desert, and montane habitats</p>
+<div class="obj"><span class="obj-lbl">Learning Objectives</span><ul>
+  <li>Define terrestrial habitat and describe its main characteristics</li>
+  <li>Describe Nigeria's main terrestrial habitats arranged south to north</li>
+  <li>Explain the abiotic factors that determine which terrestrial habitat forms in a region</li>
+  <li>Name organisms characteristic of each Nigerian terrestrial habitat</li>
+</ul></div>
+<p><span class="hl">Terrestrial habitats</span> are land-based environments. Organisms on land face very different challenges from aquatic organisms: they must support their body weight against gravity, prevent water loss through desiccation, breathe air directly, and cope with extremes of temperature and wind. The two most important abiotic factors determining which terrestrial habitat forms are <strong>temperature</strong> and <strong>rainfall</strong>.</p>
+<h3 class="sub">Nigeria's Terrestrial Habitat Zones — South to North</h3>
+<div class="zone-stack">
+  <div class="zone-row"><div class="zone-label" style="background:var(--teal)"><strong>MANGROVE SWAMP</strong><span>Bayelsa, Rivers, Delta, Akwa Ibom | 2,000–4,000 mm rainfall</span></div><div class="zone-data"><b>Vegetation:</b> Mangrove trees (Rhizophora, Avicennia), water hyacinth, nipa palm | <b>Animals:</b> Mudskipper, manatee, crocodile, mangrove kingfisher, crab, periwinkle | <b>Economy:</b> Fishing, oil &amp; gas</div></div>
+  <div class="zone-row"><div class="zone-label" style="background:var(--green)"><strong>TROPICAL RAINFOREST</strong><span>Edo, Ondo, Cross River, Ogun | 1,500–2,500 mm</span></div><div class="zone-data"><b>Vegetation:</b> Iroko, mahogany, oil palm, rubber, raffia palm, lianas, epiphytes | <b>Animals:</b> Chimpanzee, forest elephant, drill monkey, hornbill, python, bush pig, pangolin | <b>Economy:</b> Timber, cocoa, rubber</div></div>
+  <div class="zone-row"><div class="zone-label" style="background:var(--green2)"><strong>GUINEA SAVANNA</strong><span>Benue, FCT, Kwara, Plateau, Niger | 1,000–1,500 mm</span></div><div class="zone-data"><b>Vegetation:</b> Grasses (Andropogon), locust bean, shea butter, scattered woodland | <b>Animals:</b> Kob antelope, warthog, baboon, patas monkey, ground hornbill | <b>Economy:</b> Yam, cassava, maize, cattle</div></div>
+  <div class="zone-row"><div class="zone-label" style="background:var(--gold)"><strong>SUDAN SAVANNA</strong><span>Kano, Kaduna, Katsina, Sokoto | 500–1,000 mm</span></div><div class="zone-data"><b>Vegetation:</b> Short grasses, acacia trees, baobab, groundnut, kapok | <b>Animals:</b> Lion (rare), cheetah, gazelle, long-tailed starling, monitor lizard | <b>Economy:</b> Groundnut, cotton, sorghum, millet</div></div>
+  <div class="zone-row"><div class="zone-label" style="background:var(--coral)"><strong>SAHEL SAVANNA</strong><span>Borno, Yobe, N. Katsina | 250–500 mm</span></div><div class="zone-data"><b>Vegetation:</b> Very sparse grasses, thorny scrub, desert date (Balanites), doum palm, gum arabic | <b>Animals:</b> Addax antelope (critically endangered), ostrich, jerboa, desert monitor | <b>Economy:</b> Nomadic herding, gum arabic</div></div>
+  <div class="zone-row"><div class="zone-label" style="background:var(--purple)"><strong>MONTANE / JOS PLATEAU</strong><span>Plateau State, parts of Taraba | 1,200–1,500 mm · 1,200 m altitude</span></div><div class="zone-data"><b>Vegetation:</b> Montane grassland, bracken fern, eucalyptus, pine plantations | <b>Animals:</b> Rock hyrax, olive baboon, roan antelope, sunbirds, aardvark | <b>Economy:</b> Temperate vegetables, potato, wheat, tin mining</div></div>
+</div>
+<div class="note sky"><strong>Why Nigeria Has Different Vegetation Zones:</strong><br>
+The single most important reason is <strong>rainfall decreasing from south to north</strong>. The south is near the Atlantic Ocean and receives the moisture-laden south-west trade winds (ITCZ) — very wet. The north is far from the ocean and dominated by the dry Harmattan (north-east trade winds from the Sahara) — very dry. Temperature varies much less across Nigeria than rainfall does.
+</div>
+
+<!-- S5 -->
+<div id="s5" class="sec-hdr"><span class="sec-num">05</span><span class="sec-title">Organisms in Terrestrial Habitats</span></div>
+<p class="sec-sub">Plants, animals, and their remarkable adaptations to life on land</p>
+<div class="obj"><span class="obj-lbl">Learning Objectives</span><ul>
+  <li>Name and classify organisms in Nigerian terrestrial habitats</li>
+  <li>Describe structural, physiological, and behavioural adaptations to land life</li>
+  <li>Explain how organisms in different terrestrial habitats cope with their specific conditions</li>
+  <li>Construct food chains for Nigerian terrestrial habitats</li>
+</ul></div>
+
+<h3 class="sub">Rainforest Adaptations</h3>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Organism</th><th>Adaptation</th><th>Type</th><th>How It Helps Survival</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Rainforest trees (Iroko)</strong></td><td>Buttress roots — wide flat roots extending outward from trunk base</td><td>Structural</td><td>Stability in shallow, nutrient-poor laterite soils; spreads tree's weight over large area to prevent toppling</td></tr>
+    <tr><td><strong>All rainforest trees</strong></td><td>Drip-tip leaves — pointed leaf tips</td><td>Structural</td><td>Channel rainwater off quickly; prevent algal and fungal growth on leaf surface that would block photosynthesis in the humid conditions</td></tr>
+    <tr><td><strong>Epiphytes (orchids, bromeliads)</strong></td><td>Grow on branches of tall trees; roots absorb moisture from humid air</td><td>Structural</td><td>Access sunlight at canopy level without rooting in nutrient-poor soil and without competing for floor nutrients</td></tr>
+    <tr><td><strong>Tree frogs</strong></td><td>Sticky adhesive toe pads; bright warning colours (aposematic coloration)</td><td>Structural</td><td>Grip smooth wet leaves in humid forest; bright colours warn predators of toxic skin secretions</td></tr>
+    <tr><td><strong>Chimpanzees</strong></td><td>Opposable thumbs; tool use; complex social behaviour</td><td>Structural/Behavioural</td><td>Grasp branches and use tools (sticks to extract termites); cooperative foraging and predator warning in social groups</td></tr>
+    <tr><td><strong>Leaf insects (Phyllium)</strong></td><td>Body precisely mimics a leaf in shape, colour, and texture — including fake "veins"</td><td>Structural (camouflage)</td><td>Near-perfect camouflage from predators — one of the most extraordinary structural adaptations in the animal kingdom</td></tr>
+  </tbody>
+</table></div>
+
+<h3 class="sub">Savanna Adaptations</h3>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Organism</th><th>Adaptation</th><th>Type</th><th>How It Helps Survival</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Acacia trees</strong></td><td>Flat-topped umbrella crown; small waxy compound leaves; thorns; deep tap roots</td><td>Structural</td><td>Crown maximises light capture over large area; small waxy leaves reduce water loss; thorns deter browsers; deep roots reach water table</td></tr>
+    <tr><td><strong>Baobab tree (Adansonia)</strong></td><td>Massive water-storing trunk (up to 120,000 litres); leafless during the dry season</td><td>Structural/Physiological</td><td>Trunk stores enormous water reserves for the dry season; losing leaves stops water loss through transpiration during drought</td></tr>
+    <tr><td><strong>Savanna grasses (Andropogon)</strong></td><td>Deep fibrous root systems; grow from base not tip; seeds survive fire</td><td>Structural/Physiological</td><td>Roots survive both fire and drought; rapid regrowth from undamaged base after burning; fire-resistant seeds germinate after rain</td></tr>
+    <tr><td><strong>Kob antelope</strong></td><td>Long legs for speed; keen eyesight; herd behaviour; seasonal migration</td><td>Structural/Behavioural</td><td>Escape lions at high speed; early detection of approaching predators; safety in numbers; follows rains for fresh nutritious grass</td></tr>
+    <tr><td><strong>Lions</strong></td><td>Tawny coat for camouflage; cooperative hunting in prides; nocturnal activity</td><td>Structural/Behavioural</td><td>Grass-coloured coat makes them invisible while stalking; prides enable hunting prey much larger than one lion; cooler nights save energy</td></tr>
+  </tbody>
+</table></div>
+
+<h3 class="sub">Desert and Sahel Adaptations — The Camel</h3>
+<div class="note coral"><strong>🐪 Camelus dromedarius — Masterpiece of Desert Adaptation:</strong><ul>
+  <li><strong>STRUCTURAL — Fat hump:</strong> stores fat (NOT water!) — metabolised to energy and water when food is scarce; hump becomes floppy when depleted</li>
+  <li><strong>STRUCTURAL — Long eyelashes + closeable nostrils:</strong> exclude sand during Saharan sandstorms</li>
+  <li><strong>STRUCTURAL — Broad flat hooves:</strong> spread weight over soft sand to prevent sinking</li>
+  <li><strong>PHYSIOLOGICAL — Concentrated urine + dry faeces:</strong> can lose 25% of body weight in water without dying (humans die at 12%)</li>
+  <li><strong>PHYSIOLOGICAL — Fluctuating body temperature:</strong> allows temperature to rise from 34°C (night) to 41°C (day) before sweating begins — saves litres of water per day</li>
+  <li><strong>PHYSIOLOGICAL — Can drink 100–150 litres in one sitting</strong> and restore body water within minutes — no other mammal can do this</li>
+  <li><strong>BEHAVIOURAL — Feeds during cooler parts of the day;</strong> huddles in groups to reduce wind-exposed surface area; faces sun at midday to minimise exposed body area</li>
+</ul></div>
+
+<h3 class="sub">Terrestrial Food Chains — Nigerian Examples</h3>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Habitat</th><th>Food Chain</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Tropical Rainforest</strong></td><td>Leaves and fruits → Forest elephant → Lion (rare) → Vulture → Decomposers</td></tr>
+    <tr><td><strong>Guinea Savanna</strong></td><td>Grass → Grasshopper → Lizard → Hawk/Eagle → Decomposers</td></tr>
+    <tr><td><strong>Guinea Savanna</strong></td><td>Grass → Kob antelope → Lion → Vulture → Bacteria (decomposers)</td></tr>
+    <tr><td><strong>Sudan Savanna</strong></td><td>Grass and seeds → Jerboa → Desert fox → Eagle → Decomposers</td></tr>
+    <tr><td><strong>Sahel/Desert edge</strong></td><td>Thorny shrubs → Addax antelope → Cheetah → Vulture → Bacteria</td></tr>
+  </tbody>
+</table></div>
+
+<!-- S6 -->
+<div id="s6" class="sec-hdr"><span class="sec-num">06</span><span class="sec-title">Comparing Aquatic and Terrestrial Habitats</span></div>
+<p class="sec-sub">The physical differences that drive the evolution of different adaptations</p>
+<div class="obj"><span class="obj-lbl">Learning Objectives</span><ul>
+  <li>Compare the physical conditions in aquatic and terrestrial habitats</li>
+  <li>Explain how these differences drive the evolution of different adaptations</li>
+  <li>Describe how amphibians successfully bridge both environments</li>
+  <li>Explain why some organisms are strictly restricted to one habitat type</li>
+</ul></div>
+<div class="tbl-wrap"><table class="comp-table">
+  <thead><tr><th style="background:var(--forest)">Feature</th><th style="background:var(--sky)">💧 Aquatic Habitat</th><th style="background:var(--green)">🌿 Terrestrial Habitat</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Support / Buoyancy</strong></td><td>Water provides buoyancy — no need for strong skeletons against gravity</td><td>Gravity must be counteracted — strong bones (animals) or wood (plants) needed</td></tr>
+    <tr><td><strong>Desiccation risk</strong></td><td>No risk of drying out — water surrounds the organism</td><td>Major challenge — scales, cuticle, bark, or behaviour must prevent water loss</td></tr>
+    <tr><td><strong>Gas exchange</strong></td><td>Dissolved O₂ absorbed through gills or moist skin surfaces</td><td>O₂ breathed as gas through lungs (animals) or stomata (plants); air has 30× more O₂</td></tr>
+    <tr><td><strong>Temperature stability</strong></td><td>Water changes temperature slowly — more stable; less extreme</td><td>Air temperature changes rapidly — wider daily and seasonal temperature swings</td></tr>
+    <tr><td><strong>Salinity management</strong></td><td>Critical — freshwater fish absorb water; marine fish lose water (osmoregulation)</td><td>Usually not an issue except in saline soils or salt-spray coastal environments</td></tr>
+    <tr><td><strong>Light availability</strong></td><td>Decreases rapidly with depth — producers limited to shallow photic zone</td><td>Generally freely available at surface; limited under dense canopy but not by depth</td></tr>
+    <tr><td><strong>Locomotion</strong></td><td>Streamlined bodies; fins; paddle limbs — effective in dense water</td><td>Limbs for walking/running; wings for flight — entirely different mechanics</td></tr>
+    <tr><td><strong>Reproduction</strong></td><td>External fertilisation possible in water; larvae often develop aquatically</td><td>Internal fertilisation or waterproof eggs needed; gametes cannot dry out on land</td></tr>
+  </tbody>
+</table></div>
+
+<h3 class="sub">Amphibians — Bridging Both Habitats</h3>
+<p>Amphibians (frogs, toads, salamanders) are uniquely adapted to live in <strong>BOTH</strong> aquatic and terrestrial habitats at different stages of their life cycle. They must return to water to reproduce — demonstrating that the transition from water to land, which occurred ~375 million years ago, was never fully completed.</p>
+<div class="life-cycle">
+  <div class="lc-step" style="background:var(--skylt);border:1px solid var(--sky)">
+    <div class="lc-num" style="color:var(--sky)">1</div>
+    <div class="lc-title" style="color:var(--sky)">Eggs (Aquatic)</div>
+    <div class="lc-body">Laid in water or very moist areas. Jelly coat prevents drying. No hard shell (would block O₂ exchange). Must remain moist.</div>
+  </div>
+  <div class="lc-arrow">→</div>
+  <div class="lc-step" style="background:var(--teallt);border:1px solid var(--teal)">
+    <div class="lc-num" style="color:var(--teal)">2</div>
+    <div class="lc-title" style="color:var(--teal)">Tadpoles (Aquatic)</div>
+    <div class="lc-body">Fully aquatic. Gills for breathing in water. Long tail for swimming. No legs. Herbivorous (algae).</div>
+  </div>
+  <div class="lc-arrow">→</div>
+  <div class="lc-step" style="background:#fdf6e3;border:1px solid var(--gold)">
+    <div class="lc-num" style="color:var(--gold)">3</div>
+    <div class="lc-title" style="color:var(--gold)">Metamorphosis</div>
+    <div class="lc-body">Gills → lungs. Legs develop. Tail absorbed. Diet changes from herbivore to carnivore. Complete transformation.</div>
+  </div>
+  <div class="lc-arrow">→</div>
+  <div class="lc-step" style="background:#eef6ee;border:2px solid var(--green)">
+    <div class="lc-num" style="color:var(--green)">4</div>
+    <div class="lc-title" style="color:var(--green)">Adult Frog (Terrestrial)</div>
+    <div class="lc-body">Lungs for air breathing. Moist skin for supplementary gas exchange. Must remain moist. Jumps on land. Returns to water to breed.</div>
+  </div>
+</div>
+
+<!-- S7 -->
+<div id="s7" class="sec-hdr"><span class="sec-num">07</span><span class="sec-title">Food Chains and the 10% Rule</span></div>
+<p class="sec-sub">Energy flow through aquatic and terrestrial ecosystems</p>
+<div class="obj"><span class="obj-lbl">Learning Objectives</span><ul>
+  <li>Construct and interpret food chains for both aquatic and terrestrial habitats</li>
+  <li>Identify producers, primary consumers, secondary consumers, and decomposers</li>
+  <li>Apply the 10% energy rule to calculate energy at each trophic level</li>
+  <li>Explain why food chains rarely exceed 5 trophic levels</li>
+</ul></div>
+<p>In every habitat — whether aquatic or terrestrial — energy enters through <strong>PRODUCERS</strong> (organisms that photosynthesise) and flows through the system as organisms eat each other. Only about <span class="hl">10%</span> of energy is transferred from one trophic level to the next — the remaining 90% is lost as heat during respiration, used for the organism's own life processes, or passes out as undigested waste.</p>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Trophic Level</th><th>Aquatic Example</th><th>Terrestrial Example</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Producer (Level 1)</strong><br>Autotrophs — make own food via photosynthesis</td><td>Phytoplankton, water lily, Spirogyra, seaweed, mangrove leaves</td><td>Grasses, trees, shrubs, herbs — all photosynthesising plants</td></tr>
+    <tr><td><strong>Primary Consumer (Level 2)</strong><br>Herbivores — eat producers only</td><td>Zooplankton (Daphnia), water snails, tilapia, small fish larvae</td><td>Grasshoppers, caterpillars, kob antelope, elephants, rabbits</td></tr>
+    <tr><td><strong>Secondary Consumer (Level 3)</strong><br>Carnivores — eat herbivores</td><td>Larger fish (catfish), frogs, herons, kingfishers</td><td>Frogs, lizards, snakes, insect-eating birds, foxes</td></tr>
+    <tr><td><strong>Tertiary Consumer (Level 4)</strong><br>Apex predators</td><td>Nile perch, crocodile, osprey, fish eagle</td><td>Lion, eagle, large snakes, leopard, hawk</td></tr>
+    <tr><td><strong>Decomposers</strong><br>Break down dead organic matter</td><td>Aquatic bacteria and fungi — return nutrients to water for producers</td><td>Soil bacteria, fungi, earthworms — return nutrients to soil for plants</td></tr>
+  </tbody>
+</table></div>
+<div class="note"><strong>The 10% Energy Rule — Example Calculation:</strong><br>
+Starting with 10,000 kJ stored in producers: Level 2 (herbivores) = 1,000 kJ → Level 3 (carnivores) = 100 kJ → Level 4 (apex predators) = 10 kJ. By the 5th trophic level, only 1 kJ remains from the original 10,000 kJ. This is why food chains rarely exceed 5 trophic levels — there is simply not enough energy left to support a viable population at level 6.<br><br>
+The <strong>Pyramid of Energy is ALWAYS upright</strong> and can NEVER be inverted — energy always decreases going up the trophic levels.
+</div>
+
+<!-- S8 -->
+<div id="s8" class="sec-hdr"><span class="sec-num">08</span><span class="sec-title">Threats and Conservation</span></div>
+<p class="sec-sub">Human impact on Nigerian habitats and strategies to protect them</p>
+<div class="obj"><span class="obj-lbl">Learning Objectives</span><ul>
+  <li>Identify the major threats to aquatic and terrestrial habitats in Nigeria</li>
+  <li>Explain the ecological consequences of habitat destruction</li>
+  <li>Define conservation and describe specific methods used in Nigeria</li>
+  <li>Evaluate the importance of conservation for Nigeria's food security and biodiversity</li>
+</ul></div>
+<h3 class="sub">Threats to Aquatic Habitats</h3>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Threat</th><th>How It Damages the Habitat</th><th>Nigerian Example</th><th>Conservation Solution</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Oil Pollution</strong></td><td>Crude oil spills coat water surface; smother mangrove roots; kill fish and birds; contaminate sediment for decades</td><td>Niger Delta: Ogoniland and Bayelsa oil spills — some sites not cleaned for 50+ years (UNEP 2011 Report)</td><td>HYPREP (Hydrocarbon Pollution Remediation Project); mandatory oil company clean-up; community monitoring</td></tr>
+    <tr><td><strong>Water Pollution</strong></td><td>Industrial effluents, agricultural runoff, and sewage kill aquatic organisms; reduce dissolved oxygen; contaminate food chains</td><td>Lagos Lagoon industrial effluent; Kano River pesticide runoff from irrigation farms</td><td>Wastewater treatment laws; ban harmful pesticides; river quality monitoring programmes</td></tr>
+    <tr><td><strong>Overfishing</strong></td><td>Removes key fish species faster than they reproduce; collapses fish populations; disrupts food webs</td><td>Lake Chad fish catch collapsed from 100,000 tonnes/year (1970s) to critically low levels today</td><td>Fishing seasons and closed periods; minimum mesh size regulations; marine protected areas; aquaculture development</td></tr>
+    <tr><td><strong>Lake Chad Shrinkage</strong></td><td>Lake has lost 90% of its area since 1960 — loss of habitat for millions of organisms and 30 million people</td><td>Once 6th largest lake in the world; now a fraction of its original size due to climate change and irrigation overuse</td><td>International Lake Chad Basin Commission; water-efficient irrigation; Great Green Wall reforestation</td></tr>
+    <tr><td><strong>Invasive Water Hyacinth</strong></td><td>Covers waterways; blocks sunlight and depletes oxygen; prevents fishing and boat movement; outcompetes native aquatic plants</td><td>Water hyacinth covers major sections of River Niger and Jebba Lake; fishing and navigation severely impacted</td><td>Biological control using Neochetina weevils; manual removal; avoid chemical herbicides that harm other organisms</td></tr>
+  </tbody>
+</table></div>
+<h3 class="sub">Threats to Terrestrial Habitats</h3>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Threat</th><th>How It Damages the Habitat</th><th>Nigerian Example</th><th>Conservation Solution</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Deforestation</strong></td><td>Removes trees; destroys habitat structure; causes soil erosion; reduces biodiversity; disrupts water cycle</td><td>Nigeria lost 96% of its rainforest since 1900; Cross River, Ondo, Ogun forests still declining rapidly</td><td>Reforestation; sustainable timber certification; community forest management; REDD+ carbon payments</td></tr>
+    <tr><td><strong>Desertification</strong></td><td>Desert spreads southward as vegetation stripped by overgrazing and tree cutting; topsoil lost to Harmattan wind erosion</td><td>Desert edge advancing ~1 km/year south into Nigeria's Sahel; Lake Chad basin losing vegetation rapidly</td><td>Great Green Wall of Africa (8,000 km tree belt across Sahel); shelterbelts; controlled grazing</td></tr>
+    <tr><td><strong>Bush Burning</strong></td><td>Destroys habitat structure; kills soil organisms and small animals; releases CO₂; exposes bare soil to erosion</td><td>Widespread across Nigerian savanna — both accidental and deliberate; annual burning reduces habitat biodiversity</td><td>Community fire management; fire breaks; education about ecological consequences of burning</td></tr>
+    <tr><td><strong>Overgrazing</strong></td><td>Cattle and goats strip all vegetation; soil exposed to wind and rain; compaction prevents water absorption</td><td>Herder-farmer conflicts across Nigeria's middle belt partly driven by degraded grazing land</td><td>Rotational grazing; livestock ranching; drought-resistant fodder crops</td></tr>
+    <tr><td><strong>Hunting &amp; Poaching</strong></td><td>Removes key species from food webs; disrupts predator-prey balance; can cause local extinction</td><td>Nigeria's lion, forest elephant, chimpanzee, Cross River gorilla, and pangolin all critically threatened</td><td>Anti-poaching law enforcement; national parks and reserves; community benefit-sharing from wildlife tourism</td></tr>
+  </tbody>
+</table></div>
+<div class="two-col">
+  <div class="col-box green-col"><h4>🌳 Protected Areas in Nigeria</h4><ul>
+    <li><strong>Yankari National Park (Bauchi)</strong> — elephants, hippos, waterbuck, baboons, hot springs — Nigeria's flagship park</li>
+    <li><strong>Cross River National Park</strong> — last Cross River gorillas; Nigeria's largest remaining rainforest block</li>
+    <li><strong>Gashaka-Gumti National Park (Taraba)</strong> — Nigeria's largest national park; savanna and montane habitats</li>
+    <li><strong>Kainji Lake National Park (Niger State)</strong> — protects aquatic and savanna ecosystems</li>
+    <li><strong>Hadejia-Nguru Wetlands (Jigawa/Yobe)</strong> — Ramsar-listed international bird habitat</li>
+  </ul></div>
+  <div class="col-box teal-col"><h4>🛡 Active Conservation Strategies</h4><ul>
+    <li><strong>Great Green Wall:</strong> 8,000 km of trees planted across Sahel — Nigeria is a partner nation; fights desertification</li>
+    <li><strong>HYPREP:</strong> Hydrocarbon Pollution Remediation Project — cleaning up Niger Delta</li>
+    <li><strong>NEWMAP:</strong> Nigeria Erosion and Watershed Management Project (World Bank funded)</li>
+    <li><strong>Water hyacinth biocontrol:</strong> <em>Neochetina</em> weevils introduced to control invasive water plants biologically</li>
+    <li><strong>Community conservation:</strong> local people earn income from ecotourism and wildlife ranger jobs</li>
+  </ul></div>
+</div>
+
+<!-- S9 -->
+<div id="s9" class="sec-hdr"><span class="sec-num">09</span><span class="sec-title">Examination Practice Questions</span></div>
+<p class="sec-sub">WAEC · NECO · JAMB · Cambridge style</p>
+<div class="exam-box">
+  <span class="exam-tag">SECTION A — MULTIPLE CHOICE QUESTIONS</span>
+  <h3>Test Your Understanding</h3>
+  <div class="q-block"><div class="q-num">Q1</div><p>A pond is an example of which type of habitat?</p><ol class="q-opts"><li>Terrestrial habitat</li><li>Freshwater aquatic habitat</li><li>Marine habitat</li><li>Estuarine habitat</li></ol><div class="q-ans">Answer: B — A pond contains freshwater (very low salinity); it is a lentic (still) freshwater habitat</div></div>
+  <div class="q-block"><div class="q-num">Q2</div><p>Which of the following organisms would you expect to find ONLY in a terrestrial habitat?</p><ol class="q-opts"><li>Crocodile</li><li>Water lily</li><li>Earthworm</li><li>Mudskipper</li></ol><div class="q-ans">Answer: C — Earthworms are fully terrestrial; crocodiles and mudskippers use both habitats; water lily is aquatic</div></div>
+  <div class="q-block"><div class="q-num">Q3</div><p>The ocean zone where light can penetrate and support photosynthesis AND where most commercial fish are found is:</p><ol class="q-opts"><li>Benthic zone</li><li>Abyssal zone</li><li>Neritic (photic) zone (0–200 m)</li><li>Aphotic zone</li></ol><div class="q-ans">Answer: C — The neritic zone receives sunlight, supports phytoplankton and seaweed, and contains most commercially important fish</div></div>
+  <div class="q-block"><div class="q-num">Q4</div><p>The MOST important abiotic factors that determine the type of terrestrial habitat in a region are:</p><ol class="q-opts"><li>Soil type and pH</li><li>Altitude and slope</li><li>Temperature and rainfall</li><li>Wind speed and direction</li></ol><div class="q-ans">Answer: C — Temperature and rainfall are the two overriding abiotic factors determining terrestrial biome type</div></div>
+  <div class="q-block"><div class="q-num">Q5</div><p>Freshwater fish produce large amounts of dilute urine because:</p><ol class="q-opts"><li>They drink large amounts of freshwater to stay hydrated</li><li>Their body fluids are MORE concentrated than the surrounding water, so water enters by osmosis</li><li>Their body fluids are LESS concentrated than the surrounding water</li><li>Their gills actively pump water into the body</li></ol><div class="q-ans">Answer: B — Freshwater fish body fluids are more concentrated → water enters by osmosis → must excrete excess water as large amounts of dilute urine</div></div>
+  <div class="q-block"><div class="q-num">Q6</div><p>The Niger Delta is described as the largest mangrove ecosystem in Africa. Its BIGGEST current threat is:</p><ol class="q-opts"><li>Overfishing by foreign trawlers</li><li>Introduction of water hyacinth</li><li>Crude oil pollution from pipeline spills</li><li>Rising sea levels from global warming</li></ol><div class="q-ans">Answer: C — Oil pollution from pipeline spills is the greatest threat; UNEP (2011) called for a 25–30 year clean-up of Ogoniland</div></div>
+  <div class="q-block"><div class="q-num">Q7</div><p>In a food chain: Grass → Kob antelope → Lion → Vulture → Bacteria. If the kob antelope population suddenly doubled, which of the following would MOST LIKELY happen in the short term?</p><ol class="q-opts"><li>The grass population would increase</li><li>The lion population would decrease immediately</li><li>The grass population would decrease and lion population would increase</li><li>The vulture population would increase immediately</li></ol><div class="q-ans">Answer: C — More antelope = more grass consumed (grass decreases); more food for lions = more lions (lion population increases)</div></div>
+  <div class="q-block"><div class="q-num">Q8</div><p>Lake Chad has shrunk by approximately 90% since 1960. The primary cause of this is:</p><ol class="q-opts"><li>Oil pollution from Nigerian petroleum industry</li><li>Introduction of water hyacinth blocking the lake</li><li>Climate change (reduced rainfall) combined with overuse of water for irrigation</li><li>Overfishing causing disruption of the aquatic food web</li></ol><div class="q-ans">Answer: C — Lake Chad's shrinkage is caused by reduced rainfall (climate change) AND massive water extraction for irrigation by surrounding countries</div></div>
+</div>
+<div class="exam-box" style="border-color:var(--green);background:#eef6ee">
+  <span class="exam-tag" style="color:var(--green)">SECTION B — THEORY AND ESSAY QUESTIONS</span>
+  <h3>Short Answer and Essay Questions</h3>
+  <div class="q-block"><div class="q-num">Q1 — Aquatic Habitats [8 marks]</div><p>(a) Define an aquatic habitat. &nbsp;[2]<br>(b) Name THREE types of aquatic habitat found in Nigeria. For each: give an example location, name TWO organisms found there, and state ONE physical factor that characterises it. &nbsp;[6]</p></div>
+  <div class="q-block"><div class="q-num">Q2 — Organisms and Adaptations [10 marks]</div><p>(a) Explain what is meant by an adaptation. &nbsp;[2]<br>(b) Describe FOUR structural adaptations of a fish to its aquatic habitat, explaining how each adaptation aids survival. &nbsp;[4]<br>(c) Describe TWO structural adaptations of a rainforest tree to its terrestrial habitat. &nbsp;[2]<br>(d) Explain why amphibians must return to water to breed. &nbsp;[2]</p></div>
+  <div class="q-block"><div class="q-num">Q3 — Food Chains [8 marks]</div><p>(a) Using organisms from a freshwater habitat in Nigeria, write a food chain with FOUR trophic levels and identify each organism's trophic level. &nbsp;[4]<br>(b) If producers in a pond contain 100,000 kJ of energy, calculate the energy available to: (i) primary consumers, (ii) secondary consumers, (iii) tertiary consumers. Show all working. &nbsp;[3]<br>(c) Why is the Pyramid of Energy ALWAYS upright? &nbsp;[1]</p></div>
+  <div class="q-block"><div class="q-num">Q4 — Comparison [6 marks]</div><p>(a) State THREE ways in which aquatic and terrestrial habitats differ in the physical conditions they provide. &nbsp;[3]<br>(b) Explain why a freshwater fish would die if placed in the sea, and why a marine fish would die if placed in a river. Use the concept of osmosis in your answer. &nbsp;[3]</p></div>
+  <div class="q-block"><div class="q-num">Q5 — Threats and Conservation [8 marks]</div><p>(a) Describe THREE ways in which human activities threaten aquatic habitats in Nigeria. Give a specific Nigerian example for each. &nbsp;[6]<br>(b) Name TWO protected areas in Nigeria and state the type of habitat each protects. &nbsp;[2]</p></div>
+  <div class="q-block"><div class="q-num">Q6 — Essay [10 marks]</div><p>Discuss how organisms are adapted to life in EITHER the savanna OR the tropical rainforest in Nigeria. Your answer should include: the climate and main vegetation of the habitat; the names of at least FOUR organisms; a description of at least THREE adaptations of EACH named organism; ONE food chain from the habitat; and ONE threat to the habitat with a suggested conservation measure.</p></div>
+</div>
+
+<!-- S10 -->
+<div id="s10" class="sec-hdr"><span class="sec-num">10</span><span class="sec-title">Summary — Master Checklist</span></div>
+<p class="sec-sub">Everything you must know about Aquatic and Terrestrial Habitats</p>
+<div class="checklist">
+  <h3>✅ Aquatic and Terrestrial Habitats — Complete Revision Checklist</h3>
+  <div class="check-grid">
+    <div class="check-item"><span class="tick">✔</span><span>HABITAT = natural place where organism lives, feeds, reproduces, and finds shelter</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>Two broad categories: AQUATIC (water-based) and TERRESTRIAL (land-based)</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>Temperature + Rainfall = two most important abiotic factors determining terrestrial habitat type</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>AQUATIC habitats: Freshwater (rivers, lakes, ponds, swamps) · Marine (ocean) · Estuarine (mangrove)</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>Freshwater: low salinity (&lt;0.5 ppt); Lotic (moving — rivers) vs Lentic (still — lakes, ponds)</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>Marine zones: Intertidal → Neritic (photic, 0–200 m, most life) → Pelagic → Benthic (no light)</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>Neritic zone (0–200 m): receives light; most marine life; most commercially important fish</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>Niger Delta = largest mangrove in Africa; 3rd largest globally; critical nursery for fish</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>Aquatic organism groups: Plankton (drift) · Nekton (swim) · Benthos (bottom) · Neuston (surface)</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>Fish adaptations: streamlined body, gills, lateral line, swim bladder, osmoregulation</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>Freshwater fish: body MORE concentrated → water enters → dilute urine produced in large amounts</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>Marine fish: body LESS concentrated → water leaves → drink seawater → concentrated urine produced</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>Nigeria's zones (S→N): Mangrove → Rainforest → Guinea Savanna → Sudan Savanna → Sahel → Montane</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>Rainforest: buttress roots (support in shallow soil); drip-tip leaves (shed water fast)</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>Savanna: deep grass roots survive fire; acacia flat crown; baobab water-storing trunk</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>Camel: fat hump (NOT water!), concentrated urine, wide hooves, fluctuating body temperature</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>Amphibians: larvae (tadpoles) fully aquatic; adults primarily terrestrial; must return to water to breed</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>Food chains start with PRODUCERS; arrows show direction of energy flow</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>10% energy rule: 90% lost as heat at each level; food chains rarely exceed 5 trophic levels</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>Pyramid of Energy is ALWAYS upright — it can NEVER be inverted</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>Aquatic threats: oil pollution, water pollution, overfishing, Lake Chad shrinkage, water hyacinth</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>Terrestrial threats: deforestation, desertification, bush burning, overgrazing, hunting/poaching</span></div>
+    <div class="check-item"><span class="tick">✔</span><span>Conservation: Yankari NP, Cross River NP, Great Green Wall, HYPREP, NEWMAP, Ramsar wetlands</span></div>
+  </div>
+</div>
+
+<div class="page-footer">
+  AQUATIC AND TERRESTRIAL HABITATS · SS1 / YEAR 10 BIOLOGY · REF: ESSENTIAL BIOLOGY — M.C. MICHAEL<br>
+  WAEC · NECO · JAMB · CAMBRIDGE · PREPARED FOR CLASSROOM USE
+</div>
+</div>
+
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script>window.addEventListener('scroll',()=>{document.getElementById('backTop').style.display=window.scrollY>400?'block':'none'});</script>
+</body>
+</html>
